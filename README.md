@@ -43,7 +43,8 @@ A journal is listed for a year if it has at least 50 items in the two years befo
 - Only citations from papers in PubMed count. The values are close to those of other lists in medicine and biology. They are too low in
   physics, engineering and computer science.
 - An item is what PubMed labels as an article or a review (without a label, the research flag of iCite is used). PubMed gives the label "Journal Article" to many news pieces, so the averages and `h50` of journals
-  with much news are too low. By `h50`, NEJM is 41st, The Lancet 99th, JAMA 299th and The BMJ 2,323rd. Do not use the ranks of these journals. A rule that removes such pieces was tested and not used (H14 to H16 in `HYPOTHESES.md`).
+  with much news are too low. By `h50`, NEJM is 41st, The Lancet 99th, JAMA 299th and The BMJ 2,323rd. For these journals, use the plain h-index (`h2`): a piece that is
+  hardly cited cannot change it (The BMJ is 38th by it). Their size helps them there. A rule that removes such pieces was tested and not used (H14 to H16 in `HYPOTHESES.md`).
 - The figures end with 2024. A [newer iCite snapshot](https://doi.org/10.35092/yhjc35276431.v1) was released in December 2026.
 - Compare journals of the same field only. Fields differ in how much they cite.
 - A journal figure says little about one paper: in the median journal, about a third of the papers reach the average of their journal.
